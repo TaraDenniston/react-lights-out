@@ -1,5 +1,5 @@
 import Board from "./Board";
-import "./App.css";
+import "../styles/App.css";
 
 /** Simple app that just shows the LightsOut game. */
 
