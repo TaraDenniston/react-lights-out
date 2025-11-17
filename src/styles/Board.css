@@ -1,3 +1,13 @@
 .Board {
   margin: 0 auto;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 2px solid darkslategray; 
+}
+
+.Board-win-msg {
+  font-size: 5rem;
+  margin-top: 5rem;
 }
