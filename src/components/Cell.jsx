@@ -1,4 +1,3 @@
-import React from "react";
 import "../styles/Cell.css";
 
 /** A single cell on the board.
@@ -6,7 +5,7 @@ import "../styles/Cell.css";
  * This has no state --- just two props:
  *
  * - flipCellsAroundMe: a function rec'd from the board which flips this
- *      cell and the cells around of it
+ *      cell and the cells around it
  *
  * - isLit: boolean, is this cell lit?
  *
